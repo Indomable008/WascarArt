@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WascarArt - Galería de Arte Anime y Videojuegos</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header y navegación -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="fas fa-paint-brush"></i> Wascar<span>Art</span>
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio" class="active">Inicio</a></li>
+                <li><a href="#cuadros">Galería</a></li>
+                <li><a href="#personalizados">Personalizados</a></li>
+                <li><a href="#sobre-mi">Artista</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero section -->
+    <section class="hero" id="inicio">
+        <div class="container hero-content">
+            <h1>Arte con <span>Pasión</span>, Historias en Cada Trazo</h1>
+            <p>Cuadros y encargos personalizados en estilo anime y videojuegos. ¿Tienes un personaje o idea favorita? La convertimos en arte exclusivo para ti.</p>
+            <div class="hero-buttons">
+                <a href="#cuadros" class="btn">
+                    <i class="fas fa-palette"></i> Ver Galería
+                </a>
+                <a href="#personalizados" class="btn btn-outline">
+                    <i class="fas fa-magic"></i> Pedir Personalizado
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección cuadros disponibles -->
+    <section class="container" id="cuadros">
+        <div class="section-title reveal">
+            <h2>Galería de Obras</h2>
+            <p>Estas son mis obras actuales. Haz clic en cualquier imagen para verla en tamaño completo.</p>
+        </div>
+        
+        <div class="filtros reveal">
+            <button class="filtro-btn active" data-filter="todos">Todos</button>
+            <button class="filtro-btn" data-filter="videojuegos">Videojuegos</button>
+            <button class="filtro-btn" data-filter="anime">Anime</button>
+        </div>
+        
+        <div class="cuadros-grid" id="cuadrosGrid">
+            <!-- Los cuadros se cargarán dinámicamente con JavaScript -->
+        </div>
+    </section>
+
+    <!-- Modal para ver imagen en grande -->
+    <div class="modal" id="imageModal">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModal">
+                <i class="fas fa-times"></i>
+            </button>
+            <img class="modal-img" id="modalImage" src="" alt="">
+            <div class="modal-info" id="modalInfo">
+                <!-- La información se cargará dinámicamente -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Sección personalizados -->
+    <section class="personalizados" id="personalizados">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>¿Quieres Algo Exclusivo?</h2>
+                <p>Si no encuentras exactamente lo que buscas, puedo crearlo especialmente para ti.</p>
+            </div>
+            
+            <div class="pasos">
+                <div class="paso reveal">
+                    <div class="paso-numero">1</div>
+                    <h3>Cuéntame tu Idea</h3>
+                    <p>Dime el personaje, escena o idea que quieres. Puede ser de anime, videojuegos, o algo original. Juntos creamos el concepto.</p>
+                </div>
+                
+                <div class="paso reveal">
+                    <div class="paso-numero">2</div>
+                    <h3>Diseño y Aprobación</h3>
+                    <p>Te muestro un boceto digital para que veas cómo se vería tu cuadro. Lo ajustamos hasta que sea exactamente lo que imaginaste.</p>
+                </div>
+                
+                <div class="paso reveal">
+                    <div class="paso-numero">3</div>
+                    <h3>Creación y Entrega</h3>
+                    <p>Una vez aprobado, lo realizo con materiales de alta calidad. Luego lo empaco con cuidado y lo envío directamente a tu domicilio.</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 60px;" class="reveal">
+                <a href="https://wa.me/18497011308?text=Hola%20Wascar,%20me%20interesa%20un%20cuadro%20personalizado" class="btn" target="_blank">
+                    <i class="fab fa-whatsapp"></i> ¡Cuéntame tu Idea!
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección sobre mí -->
+    <section class="container sobre-mi" id="sobre-mi">
+        <div class="sobre-img reveal">
+            <img src="https://images.unsplash.com/photo-1544717305-99670f9c28f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Wascar trabajando en un dibujo">
+        </div>
+        
+        <div class="sobre-contenido">
+            <h2 class="reveal">El Artista Detrás del Trazo</h2>
+            <p class="reveal">Hola, soy <strong>Wascar Céspedes</strong>. Desde pequeño, el dibujo ha sido mi forma de expresar historias, emociones y mundos imaginarios. Me especializo en estilos anime y videojuegos, y cada cuadro que creo es parte de mi evolución como artista.</p>
+            <p class="reveal">Actualmente, utilizo mi arte para financiar mis estudios y seguir mejorando mis técnicas. Cada venta no solo me ayuda económicamente, sino que me impulsa a crecer, aprender nuevas habilidades y adquirir mejores materiales.</p>
+            <p class="reveal">Las compras también me ayudan a pulir mis otras habilidades, y según vaya aprendiendo cosas nuevas, las iré poniendo en el sitio. Mi objetivo es crear piezas que conecten con las personas y capturen momentos significativos.</p>
+            <p class="reveal">Gracias por apoyar el arte local y ser parte de este viaje creativo.</p>
+            <p class="firma reveal">Wascar Céspedes</p>
+        </div>
+    </section>
+
+    <!-- Sección contacto -->
+    <section class="contacto" id="contacto">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Contacto y Envíos</h2>
+                <p>¿Tienes dudas sobre un cuadro, quieres un pedido personalizado o necesitas información de envíos? Contáctame directamente.</p>
+            </div>
+            
+            <div class="contacto-grid">
+                <div class="contacto-item reveal">
+                    <div class="contacto-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp Principal</h3>
+                    <p><strong>+1 (849) 701-1308</strong></p>
+                    <p>Respondo rápidamente, generalmente al instante. Ideal para consultas y pedidos.</p>
+                    <a href="https://wa.me/18497011308?text=Hola%20Wascar,%20me%20interesa%20uno%20de%20tus%20cuadros" class="whatsapp-btn" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Escribir Ahora
+                    </a>
+                </div>
+                
+                <div class="contacto-item reveal">
+                    <div class="contacto-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp Alternativo</h3>
+                    <p><strong>+1 (849) 587-2323</strong></p>
+                    <p>Si no te responden en el primero, escríbeme aquí. Estoy disponible en ambos.</p>
+                    <a href="https://wa.me/18495872323?text=Hola%20Wascar,%20me%20interesa%20uno%20de%20tus%20cuadros" class="whatsapp-btn" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Escribir Aquí
+                    </a>
+                </div>
+                
+                <div class="contacto-item reveal">
+                    <div class="contacto-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>Envíos Nacionales e Internacionales</h3>
+                    <p><strong>República Dominicana:</strong> Caribe Tours y Vimenpaq para envíos a nivel nacional.</p>
+                    <p><strong>Envíos Internacionales:</strong> Coordinamos la mejor opción de envío. El cliente cubre el costo de envío internacional.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-columna">
+                    <div class="footer-logo">Wascar<span>Art</span></div>
+                    <p class="footer-descripcion">Arte con pasión desde Puerto Plata, República Dominicana. Cada cuadro es una historia única, creada con dedicación y técnica. También tengo EDUFUSION Estudio para apoyo educativo.</p>
+                </div>
+                
+                <div class="footer-columna">
+                    <h3 class="footer-links-title">Navegación</h3>
+                    <ul class="footer-links">
+                        <li><a href="#inicio"><i class="fas fa-chevron-right"></i> Inicio</a></li>
+                        <li><a href="#cuadros"><i class="fas fa-chevron-right"></i> Galería</a></li>
+                        <li><a href="#personalizados"><i class="fas fa-chevron-right"></i> Personalizados</a></li>
+                        <li><a href="#sobre-mi"><i class="fas fa-chevron-right"></i> Artista</a></li>
+                        <li><a href="#contacto"><i class="fas fa-chevron-right"></i> Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-columna">
+                    <h3 class="footer-redes-title">Conéctate Conmigo</h3>
+                    <!-- SECCIÓN ACTUALIZADA: Enlaces de Redes Sociales -->
+                    <div class="redes-lista">
+                        <a href="https://www.tiktok.com/@wascararte?_r=1&_t=ZS-92KMPgUDLgT" class="red-social" title="TikTok WascarArt" target="_blank"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.tiktok.com/@wascacespedes8?_r=1&_t=ZS-92KMVSk04G5" class="red-social" title="TikTok Juegos" target="_blank"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.tiktok.com/@wascarcespedes8?_r=1&_t=ZS-92KMgMlxgRB" class="red-social" title="TikTok Frases" target="_blank"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.facebook.com/share/1NVb4eW5Qw/" class="red-social" title="Facebook EDUFUSION" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/estudioedufusion?igsh=dnR6NGo3Z3lycXhv" class="red-social" title="Instagram EDUFUSION" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/share/1BFonimnv5/" class="red-social" title="Facebook Personal" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/wascarcespedes08?igsh=MXVkMzlsMTJ5d2RkeA==" class="red-social" title="Instagram Personal" target="_blank"><i class="fab fa-instagram"></i></a>
+                    </div>
+                    <!-- FIN DE LA SECCIÓN ACTUALIZADA -->
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>© 2024 Wascar Céspedes - WascarArt. Todos los derechos reservados.</p>
+                <p>Sitio creado con pasión desde República Dominicana.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
